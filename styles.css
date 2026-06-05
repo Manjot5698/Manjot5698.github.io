@@ -1,0 +1,45 @@
+:root {
+  scroll-padding-top: 72px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 72px;
+}
+
+.hero {
+  min-height: calc(100svh - 72px);
+  background:
+    radial-gradient(circle at 18% 20%, rgba(13, 110, 253, 0.18), transparent 28%),
+    radial-gradient(circle at 82% 18%, rgba(25, 135, 84, 0.16), transparent 24%),
+    var(--bs-body-bg);
+}
+
+.hero .lead {
+  max-width: 680px;
+}
+
+.card {
+  border-radius: 0.5rem;
+}
+
+.profile-placeholder {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(13, 110, 253, 0.16), rgba(25, 135, 84, 0.14));
+  color: var(--bs-primary);
+  font-size: 5rem;
+}
+
+.project-card {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 1rem 2rem rgba(13, 110, 253, 0.14) !important;
+}
